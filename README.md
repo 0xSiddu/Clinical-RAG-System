@@ -1,12 +1,12 @@
 # Clinical Document RAG System
 
-> Upload medical PDFs. Ask questions. Get answers grounded in the source — with citations.
+> Upload medical PDFs. Ask questions. Get answers grounded in the source -- with citations.
 
 ---
 
 ## What it does
 
-A Retrieval-Augmented Generation (RAG) system built for clinical documents. Upload a Discharge Summary, Lab Report, or any medical PDF — then ask questions about it in plain English. The system retrieves the exact passages that answer your question and surfaces them alongside the AI-generated response, so you always know where the answer came from.
+A Retrieval-Augmented Generation (RAG) system built for clinical documents. Upload a Discharge Summary, Lab Report, or any medical PDF -- then ask questions about it in plain English. The system retrieves the exact passages that answer your question and surfaces them alongside the AI-generated response, so you always know where the answer came from.
 
 ---
 
@@ -25,10 +25,10 @@ A Retrieval-Augmented Generation (RAG) system built for clinical documents. Uplo
 
 ## Features
 
-- **Vector similarity search** — chunks are embedded and stored in `pgvector`; retrieval is fast and semantically accurate
-- **Source citations** — every answer links back to the exact paragraph it was drawn from
-- **Dark mode** — full light/dark support out of the box
-- **Instant ingestion** — PDFs are chunked and embedded on upload, no manual preprocessing
+- **Vector similarity search** -- chunks are embedded and stored in `pgvector`; retrieval is fast and semantically accurate
+- **Source citations** -- every answer links back to the exact paragraph it was drawn from
+- **Dark mode** -- full light/dark support out of the box
+- **Instant ingestion** -- PDFs are chunked and embedded on upload, no manual preprocessing
 
 ---
 
